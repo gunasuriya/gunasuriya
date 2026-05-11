@@ -1,4 +1,10 @@
-## Hi there 👋
+## Senior Data Engineer / Architect — gunasuriya.com
+
+Senior Data Engineer with seven-plus years across IoT telemetry, marketing analytics, and now enterprise Conversational AI. Currently the technical authority for a six-engineer pod in Bangalore at SoundHound AI — consolidating GCP, OCI, AWS and on-prem sources into a single source of truth for Voice-AI workloads.
+
+Architecture, code review, design approval, mentorship; daily collaboration with engineering teams in the US, UK and Ukraine. Previously responsible for marketing-platform instrumentation at eDirectSys and the SolarPulse IoT telemetry product at Mahindra Teqo.
+
+Open to remote Staff or Principal roles — Bangalore or UAE. Available for client meetings and conferences in Dubai.
 
 <!--
 **gunasuriya/gunasuriya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
